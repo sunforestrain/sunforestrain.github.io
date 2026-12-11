@@ -2,9 +2,9 @@
 date = '2026-04-16T08:54:33+08:00'
 draft = false
 title = 'Value'
-featuredImage = "/images/covers/16th-april-2026.jpg"
-featuredImagePreview = "/images/covers/16th-april-2026-preview.jpg"
-images = ["/images/covers/16th-april-2026.jpg"]
+featuredImage = "/images/covers/16th-april-2026.jpg?v=20261211"
+featuredImagePreview = "/images/covers/16th-april-2026-preview.jpg?v=20261211"
+images = ["/images/covers/16th-april-2026.jpg?v=20261211"]
 categories = ['思考']
 tags = ['AI', '自我']
 +++

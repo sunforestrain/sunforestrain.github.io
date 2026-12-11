@@ -2,9 +2,9 @@
 date = '2026-04-18T21:03:25+08:00'
 draft = false
 title = 'insist'
-featuredImage = "/images/covers/insist.jpg"
-featuredImagePreview = "/images/covers/insist-preview.jpg"
-images = ["/images/covers/insist.jpg"]
+featuredImage = "/images/covers/insist.jpg?v=20261211"
+featuredImagePreview = "/images/covers/insist-preview.jpg?v=20261211"
+images = ["/images/covers/insist.jpg?v=20261211"]
 categories = ['成长']
 tags = ['坚持']
 +++

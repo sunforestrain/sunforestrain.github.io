@@ -2,9 +2,9 @@
 date = '2026-04-24T09:36:51+08:00'
 draft = false
 title = 'Stop Stressing'
-featuredImage = "/images/covers/stop-stressing.jpg"
-featuredImagePreview = "/images/covers/stop-stressing-preview.jpg"
-images = ["/images/covers/stop-stressing.jpg"]
+featuredImage = "/images/covers/stop-stressing.jpg?v=20261211"
+featuredImagePreview = "/images/covers/stop-stressing-preview.jpg?v=20261211"
+images = ["/images/covers/stop-stressing.jpg?v=20261211"]
 categories = ['生活']
 tags = ['健康', '压力管理']
 +++

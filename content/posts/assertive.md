@@ -2,9 +2,9 @@
 date = '2026-06-13T23:14:46+08:00'
 draft = false
 title = 'Assertive'
-featuredImage = "/images/covers/assertive.jpg"
-featuredImagePreview = "/images/covers/assertive-preview.jpg"
-images = ["/images/covers/assertive.jpg"]
+featuredImage = "/images/covers/assertive.jpg?v=20261211"
+featuredImagePreview = "/images/covers/assertive-preview.jpg?v=20261211"
+images = ["/images/covers/assertive.jpg?v=20261211"]
 categories = ['成长']
 tags = ['自信', '人际交往', '心态']
 +++

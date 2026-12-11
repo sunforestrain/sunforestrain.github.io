@@ -2,9 +2,9 @@
 date = '2026-05-18T09:54:42+08:00'
 draft = false
 title = 'Stay on Standby'
-featuredImage = "/images/covers/stay-on-standby.jpg"
-featuredImagePreview = "/images/covers/stay-on-standby-preview.jpg"
-images = ["/images/covers/stay-on-standby.jpg"]
+featuredImage = "/images/covers/stay-on-standby.jpg?v=20261211"
+featuredImagePreview = "/images/covers/stay-on-standby-preview.jpg?v=20261211"
+images = ["/images/covers/stay-on-standby.jpg?v=20261211"]
 categories = ['职场']
 tags = ['效率', '习惯']
 +++

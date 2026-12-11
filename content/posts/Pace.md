@@ -2,9 +2,9 @@
 date = '2026-04-20T09:06:20+08:00'
 draft = false
 title = 'Pace of work and life'
-featuredImage = "/images/covers/pace.jpg"
-featuredImagePreview = "/images/covers/pace-preview.jpg"
-images = ["/images/covers/pace.jpg"]
+featuredImage = "/images/covers/pace.jpg?v=20261211"
+featuredImagePreview = "/images/covers/pace-preview.jpg?v=20261211"
+images = ["/images/covers/pace.jpg?v=20261211"]
 categories = ['职场']
 tags = ['效率', '节奏']
 +++

@@ -2,9 +2,9 @@
 date = '2026-06-15T17:16:46+08:00'
 draft = false
 title = 'Thinking List'
-featuredImage = "/images/covers/thinking-list.jpg"
-featuredImagePreview = "/images/covers/thinking-list-preview.jpg"
-images = ["/images/covers/thinking-list.jpg"]
+featuredImage = "/images/covers/thinking-list.jpg?v=20261211"
+featuredImagePreview = "/images/covers/thinking-list-preview.jpg?v=20261211"
+images = ["/images/covers/thinking-list.jpg?v=20261211"]
 categories = ['成长']
 tags = ['自信', '心态']
 +++

@@ -2,9 +2,9 @@
 date = '2026-04-28T16:33:51+08:00'
 draft = false
 title = 'Social Media Running'
-featuredImage = "/images/covers/social-media-running.jpg"
-featuredImagePreview = "/images/covers/social-media-running-preview.jpg"
-images = ["/images/covers/social-media-running.jpg"]
+featuredImage = "/images/covers/social-media-running.jpg?v=20261211"
+featuredImagePreview = "/images/covers/social-media-running-preview.jpg?v=20261211"
+images = ["/images/covers/social-media-running.jpg?v=20261211"]
 lightgallery = true
 categories = ['思考']
 tags = ['自媒体', '创作', '自然']

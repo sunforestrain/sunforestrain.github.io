@@ -2,9 +2,9 @@
 date = '2026-04-29T14:46:15+08:00'
 draft = false
 title = 'Integrity'
-featuredImage = "/images/covers/integrity.jpg"
-featuredImagePreview = "/images/covers/integrity-preview.jpg"
-images = ["/images/covers/integrity.jpg"]
+featuredImage = "/images/covers/integrity.jpg?v=20261211"
+featuredImagePreview = "/images/covers/integrity-preview.jpg?v=20261211"
+images = ["/images/covers/integrity.jpg?v=20261211"]
 categories = ['成长']
 tags = ['自律', '自省']
 +++

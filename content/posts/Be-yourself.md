@@ -2,9 +2,9 @@
 date = '2026-04-22T09:40:33+08:00'
 draft = false
 title = 'Be Yourself'
-featuredImage = "/images/covers/be-yourself.jpg"
-featuredImagePreview = "/images/covers/be-yourself-preview.jpg"
-images = ["/images/covers/be-yourself.jpg"]
+featuredImage = "/images/covers/be-yourself.jpg?v=20261211"
+featuredImagePreview = "/images/covers/be-yourself-preview.jpg?v=20261211"
+images = ["/images/covers/be-yourself.jpg?v=20261211"]
 categories = ['成长']
 tags = ['自我', '心态']
 +++

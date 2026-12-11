@@ -2,9 +2,9 @@
 date = '2026-11-03T13:45:19+08:00'
 draft = false
 title = '爱好'
-featuredImage = "/images/covers/hobby.jpg"
-featuredImagePreview = "/images/covers/hobby-preview.jpg"
-images = ["/images/covers/hobby.jpg"]
+featuredImage = "/images/covers/hobby.jpg?v=20261211"
+featuredImagePreview = "/images/covers/hobby-preview.jpg?v=20261211"
+images = ["/images/covers/hobby.jpg?v=20261211"]
 lightgallery = true
 tags = ['爱好', '随笔']
 categories = ['生活']

@@ -2,9 +2,9 @@
 date = '2026-04-30T14:53:00+08:00'
 draft = false
 title = 'Get Real'
-featuredImage = "/images/covers/get-real.jpg"
-featuredImagePreview = "/images/covers/get-real-preview.jpg"
-images = ["/images/covers/get-real.jpg"]
+featuredImage = "/images/covers/get-real.jpg?v=20261211"
+featuredImagePreview = "/images/covers/get-real-preview.jpg?v=20261211"
+images = ["/images/covers/get-real.jpg?v=20261211"]
 categories = ['成长']
 tags = ['自省', '现实']
 +++

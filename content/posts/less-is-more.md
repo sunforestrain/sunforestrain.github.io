@@ -2,9 +2,9 @@
 date = '2026-05-14T15:09:21+08:00'
 draft = false
 title = 'Less Is More'
-featuredImage = "/images/covers/less-is-more.jpg"
-featuredImagePreview = "/images/covers/less-is-more-preview.jpg"
-images = ["/images/covers/less-is-more.jpg"]
+featuredImage = "/images/covers/less-is-more.jpg?v=20261211"
+featuredImagePreview = "/images/covers/less-is-more-preview.jpg?v=20261211"
+images = ["/images/covers/less-is-more.jpg?v=20261211"]
 categories = ['思考']
 tags = ['极简', '生活哲学']
 +++

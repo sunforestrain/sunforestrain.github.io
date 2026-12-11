@@ -2,9 +2,9 @@
 date = '2026-11-01T21:03:40+08:00'
 draft = false
 title = '小记'
-featuredImage = "/images/covers/reality-and-idealism.jpg"
-featuredImagePreview = "/images/covers/reality-and-idealism-preview.jpg"
-images = ["/images/covers/reality-and-idealism.jpg"]
+featuredImage = "/images/covers/reality-and-idealism.jpg?v=20261211"
+featuredImagePreview = "/images/covers/reality-and-idealism-preview.jpg?v=20261211"
+images = ["/images/covers/reality-and-idealism.jpg?v=20261211"]
 lightgallery = true
 tags = ['理想', '现实', '随笔']
 categories = ['思考']
