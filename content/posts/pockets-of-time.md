@@ -2,9 +2,9 @@
 date = '2026-04-18T13:01:43+08:00'
 draft = false
 title = 'Pockets of time'
-featuredImage = "/images/covers/pockets-of-time.jpg?v=20261211"
-featuredImagePreview = "/images/covers/pockets-of-time-preview.jpg?v=20261211"
-images = ["/images/covers/pockets-of-time.jpg?v=20261211"]
+featuredImage = "/images/covers/pockets-of-time.jpg?v=20261211.2"
+featuredImagePreview = "/images/covers/pockets-of-time-preview.jpg?v=20261211.2"
+images = ["/images/covers/pockets-of-time.jpg?v=20261211.2"]
 categories = ['职场']
 tags = ['效率', '碎片时间']
 +++

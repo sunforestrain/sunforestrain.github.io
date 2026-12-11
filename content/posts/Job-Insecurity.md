@@ -2,9 +2,9 @@
 date = '2026-04-21T07:31:58+08:00'
 draft =false
 title = 'Job Insecurity'
-featuredImage = "/images/covers/job-insecurity.jpg?v=20261211"
-featuredImagePreview = "/images/covers/job-insecurity-preview.jpg?v=20261211"
-images = ["/images/covers/job-insecurity.jpg?v=20261211"]
+featuredImage = "/images/covers/job-insecurity.jpg?v=20261211.2"
+featuredImagePreview = "/images/covers/job-insecurity-preview.jpg?v=20261211.2"
+images = ["/images/covers/job-insecurity.jpg?v=20261211.2"]
 categories = ['职场']
 tags = ['不确定性', '职场感悟']
 +++

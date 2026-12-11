@@ -2,9 +2,9 @@
 date = '2026-04-19T11:39:30+08:00'
 draft = false
 title = 'Me Time'
-featuredImage = "/images/covers/me-time.jpg?v=20261211"
-featuredImagePreview = "/images/covers/me-time-preview.jpg?v=20261211"
-images = ["/images/covers/me-time.jpg?v=20261211"]
+featuredImage = "/images/covers/me-time.jpg?v=20261211.2"
+featuredImagePreview = "/images/covers/me-time-preview.jpg?v=20261211.2"
+images = ["/images/covers/me-time.jpg?v=20261211.2"]
 categories = ['生活']
 tags = ['边界', '家庭']
 +++

@@ -2,9 +2,9 @@
 date = '2026-04-17T09:02:35+08:00'
 draft = false
 title = 'keeping naturally'
-featuredImage = "/images/covers/17th-april-2026.jpg?v=20261211"
-featuredImagePreview = "/images/covers/17th-april-2026-preview.jpg?v=20261211"
-images = ["/images/covers/17th-april-2026.jpg?v=20261211"]
+featuredImage = "/images/covers/17th-april-2026.jpg?v=20261211.2"
+featuredImagePreview = "/images/covers/17th-april-2026-preview.jpg?v=20261211.2"
+images = ["/images/covers/17th-april-2026.jpg?v=20261211.2"]
 categories = ['成长']
 tags = ['自然', '人际交往']
 +++
