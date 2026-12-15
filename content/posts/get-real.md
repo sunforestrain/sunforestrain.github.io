@@ -2,7 +2,6 @@
 date = '2026-04-30T14:53:00+08:00'
 draft = false
 title = 'Get Real'
-featuredImage = "/images/covers/get-real.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/get-real-preview.jpg?v=20261211.2"
 images = ["/images/covers/get-real.jpg?v=20261211.2"]
 categories = ['成长']

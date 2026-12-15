@@ -2,7 +2,6 @@
 date = '2026-10-28T00:00:00+08:00'
 draft = false
 title = '有一种心头痒叫老猫枕咸鱼'
-featuredImage = "/images/covers/cat-and-salted-fish.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/cat-and-salted-fish-preview.jpg?v=20261211.2"
 images = ["/images/covers/cat-and-salted-fish.jpg?v=20261211.2"]
 lightgallery = true

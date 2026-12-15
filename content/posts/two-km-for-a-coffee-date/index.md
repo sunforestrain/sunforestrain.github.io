@@ -2,7 +2,6 @@
 date = '2026-10-30T14:47:15+08:00'
 draft = false
 title = '骑行两公里为咖啡找伴侣'
-featuredImage = "/images/covers/two-km-for-a-coffee-date.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/two-km-for-a-coffee-date-preview.jpg?v=20261211.2"
 images = ["/images/covers/two-km-for-a-coffee-date.jpg?v=20261211.2"]
 lightgallery = true

@@ -2,7 +2,6 @@
 date = '2026-04-29T14:46:15+08:00'
 draft = false
 title = 'Integrity'
-featuredImage = "/images/covers/integrity.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/integrity-preview.jpg?v=20261211.2"
 images = ["/images/covers/integrity.jpg?v=20261211.2"]
 categories = ['成长']

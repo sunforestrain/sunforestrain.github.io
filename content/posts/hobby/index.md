@@ -2,7 +2,6 @@
 date = '2026-11-03T13:45:19+08:00'
 draft = false
 title = '爱好'
-featuredImage = "/images/covers/hobby.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/hobby-preview.jpg?v=20261211.2"
 images = ["/images/covers/hobby.jpg?v=20261211.2"]
 lightgallery = true

@@ -2,7 +2,6 @@
 date = '2026-07-12T16:00:46+08:00'
 draft = false
 title = 'Aha'
-featuredImage = "/images/covers/aha.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/aha-preview.jpg?v=20261211.2"
 images = ["/images/covers/aha.jpg?v=20261211.2"]
 categories = ['职场']

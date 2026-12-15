@@ -2,7 +2,6 @@
 date = '2026-04-20T09:06:20+08:00'
 draft = false
 title = 'Pace of work and life'
-featuredImage = "/images/covers/pace.jpg?v=20261211.2"
 featuredImagePreview = "/images/covers/pace-preview.jpg?v=20261211.2"
 images = ["/images/covers/pace.jpg?v=20261211.2"]
 categories = ['职场']
