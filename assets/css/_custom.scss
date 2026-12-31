@@ -126,3 +126,10 @@ a:hover {
 .home[data-home="posts"] .summary .featured-image-preview {
   display: none;
 }
+
+// ---------- 纯图片文章：首页已完整展示插图，收掉冗余的「阅读全文」 ----------
+// 2026-12-31 晓通要求《2027 新年快乐！》的壁纸直接在首页显示
+// 标题本身仍可点进文章页，不影响可达性；只针对这一篇，其它卡片不变
+.home[data-home="posts"] .summary:has(h1.single-title a[href="/happy-new-year-2027/"]) .post-footer > a {
+  display: none;
+}

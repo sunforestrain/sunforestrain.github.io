@@ -8,7 +8,4 @@ lightgallery = true
 tags = ['节日', '随笔']
 categories = ['生活']
 +++
-
-<!--more-->
-
 ![2027 新年快乐](images/2027-new-year.png)
