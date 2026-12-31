@@ -118,3 +118,11 @@ a:hover {
 .archive .archive-item-link:hover {
   color: #161209;
 }
+
+// ---------- 首页卡片：撤掉封面图（2026-12-31 晓通要求） ----------
+// 封面是纯白底 + #标签，白底融进页面后只剩一行标签字；整块撤掉，不做留白
+// 只隐藏、不删 front matter 的 featuredImagePreview：RSS 仍靠它插预览图
+// 照抄主题层级 .home[data-home=posts] .summary .featured-image-preview，否则特异性不够
+.home[data-home="posts"] .summary .featured-image-preview {
+  display: none;
+}
