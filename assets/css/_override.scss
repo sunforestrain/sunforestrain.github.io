@@ -1,0 +1,16 @@
+// ==============================
+// 覆盖 LoveIt 主题变量（官方入口，_variables 之后导入）
+// 背景色：纸白 #faf8f3（2026-12-31 晓通定）
+// 原则：纯文本、极简、少颜色——低饱和中性色，不抢正文
+// ==============================
+
+// ---------- 浅色：纸白 ----------
+$global-background-color: #faf8f3;
+$header-background-color: #faf8f3;
+$search-background-color: #efece5;
+$table-background-color: #faf8f3;
+$code-background-color: #f2efe8;
+
+// ---------- 暗色：沿用主题默认 ----------
+// $global-background-color-dark: #292a2d 一系本就协调，不覆盖
+// defaultTheme = "auto" 跟随系统，暗色模式保持原样

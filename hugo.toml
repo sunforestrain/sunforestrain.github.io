@@ -52,7 +52,7 @@ enableEmoji = true
   [params.app]
     title = "阳光森林雨"                   # 添加到主屏幕时显示的标题
     noFavicon = false
-    themeColor = "#ffffff"                 # Android 浏览器主题色
+    themeColor = "#faf8f3"                 # Android 浏览器主题色（= 纸白背景，2026-12-31）
     tileColor = "#da532c"                  # Windows 磁贴颜色
 
   # 页脚设置
