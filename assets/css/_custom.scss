@@ -133,3 +133,12 @@ a:hover {
 .home[data-home="posts"] .summary:has(h1.single-title a[href="/happy-new-year-2027/"]) .post-footer > a {
   display: none;
 }
+
+// ---------- 左上角日期插件（2026-12-31 晓通要求） ----------
+// 站名换成了日期，不再用标题级的加粗大字号：常规字重、略小、跟随正文色
+// 只作用于 .site-clock，将来若恢复站名，站名仍是主题原样的加粗
+.header-title .site-clock {
+  font-weight: normal;
+  font-size: 1.125rem;
+  letter-spacing: .02em;
+}
